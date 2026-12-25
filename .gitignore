@@ -1,0 +1,5 @@
+data_sensor_*.csv
+grafik_sensor_*.png
+__pycache__/
+*.pyc
+.venv/

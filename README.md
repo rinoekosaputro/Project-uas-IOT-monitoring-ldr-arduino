@@ -215,4 +215,5 @@ Dirilis di bawah lisensi [MIT](LICENSE). Tambahkan file `LICENSE` lewat **Add fi
 
 ## Penulis
 
-- [@USERNAME](https://github.com/USERNAME)
+- [@rinoekosaputro](https://github.com/rinoekosaputro)
+- [@rendyadittama03](https://github.com/rendyadittama03)
