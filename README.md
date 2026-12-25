@@ -9,8 +9,6 @@ Proyek IoT sederhana untuk membaca intensitas cahaya dengan **modul sensor LDR**
 
 ![Tampilan grafik](contoh/grafik.png)
 
-> Ganti `contoh/grafik.png` dengan tangkapan layar grafik kamu sendiri (lihat bagian [Screenshot](#screenshot)).
-
 ## Daftar Isi
 
 - [Cara Kerja](#cara-kerja)
@@ -25,6 +23,7 @@ Proyek IoT sederhana untuk membaca intensitas cahaya dengan **modul sensor LDR**
 - [Screenshot](#screenshot)
 - [Kontribusi](#kontribusi)
 - [Lisensi](#lisensi)
+- [Penulis](#penulis)
 
 ## Cara Kerja
 
@@ -66,13 +65,13 @@ Modul LDR --> Arduino (A0) --USB/Serial--> Python (cerah.py) --> Grafik live + C
 **1. Clone repository**
 
 ```bash
-git clone https://github.com/USERNAME/NAMA-REPO.git
-cd NAMA-REPO
+git clone https://github.com/rinoekosaputro/Project-uas-IOT-monitoring-ldr-arduino.git
+cd Project-uas-IOT-monitoring-ldr-arduino
 ```
 
 **2. Upload sketch ke Arduino**
 
-Buka `ldr_sensor/ldr_sensor.ino` di Arduino IDE, pilih **Tools -> Board** dan **Tools -> Port**, lalu klik **Upload**.
+Buka `ardsensor/ardsensor.ino` di Arduino IDE, pilih **Tools -> Board** dan **Tools -> Port**, lalu klik **Upload**.
 
 **3. Install dependensi Python**
 
@@ -140,8 +139,8 @@ waktu_detik,jam,ADC,Intensitas_persen
 
 ```
 .
-├── ldr_sensor/
-│   └── ldr_sensor.ino    # Sketch Arduino
+├── ardsensor/
+│   └── ardsensor.ino     # Sketch Arduino
 ├── contoh/
 │   └── grafik.png        # Screenshot untuk README
 ├── cerah.py              # Grafik live + perekam CSV
@@ -189,17 +188,18 @@ Board dengan chip **CP2102** perlu driver CP210x (Silicon Labs); chip **CH340** 
 | Grafik muncul tapi kosong | Sketch belum di-upload, atau baud rate tidak 115200 |
 | Grafik terbalik (terang = turun) | Ubah `map(adc, 0, 1023, 100, 0)` menjadi `map(adc, 0, 1023, 0, 100)` |
 | `ModuleNotFoundError: serial` | Install `pyserial`, bukan `serial` |
-| `cerah py` / `run` tidak dikenali | Gunakan `python cerah.py` (pakai titik) |
 
 ## Screenshot
 
-Simpan tangkapan layar grafik ke folder `contoh/` (misalnya `contoh/grafik.png`) lalu commit. Gambar akan tampil otomatis di bagian atas README.
+![Grafik live sensor LDR](contoh/grafik.png)
+
+Panel atas menampilkan nilai ADC, panel bawah menampilkan intensitas cahaya (%).
 
 ## Kontribusi
 
-Kontribusi sangat diterima.
+Anggota tim cukup `git clone` dan bekerja di branch masing-masing. Kontributor luar silakan fork.
 
-1. **Fork** repository ini.
+1. **Fork** repository ini (khusus kontributor luar).
 2. Buat branch baru: `git checkout -b fitur-baru`
 3. Commit perubahan: `git commit -m "Tambah fitur X"`
 4. Push: `git push origin fitur-baru`
@@ -211,9 +211,9 @@ Menemukan bug atau punya saran? Buka tab **Issues**.
 
 ## Lisensi
 
-Dirilis di bawah lisensi [MIT](LICENSE). Tambahkan file `LICENSE` lewat **Add file -> Create new file** di GitHub (tersedia template MIT).
+Dirilis di bawah lisensi [MIT](LICENSE).
 
 ## Penulis
 
-- [@rinoekosaputro](https://github.com/rinoekosaputro)
-- [@rendyadittama03](https://github.com/rendyadittama03)
+- Rino Eko Saputro ([@rinoekosaputro](https://github.com/rinoekosaputro))
+- Rendy Adittama ([@rendyadittama03](https://github.com/rendyadittama03))
